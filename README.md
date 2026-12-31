@@ -34,6 +34,7 @@ QuickBite is a food delivery platform operating in major Indian cities. In this 
 - `DIM_DELIVERY_AGENT.csv` - Stores delivery agent profile information
 - `DIM_RESTAURANT.csv` - Stores details of all partner restaurants
 - `FACT_ORDERS.csv` - Central fact table recording every delivery transaction
+- `QuickBite_Project.pdf` - Documentation of QuickBite Project
 - `Quickbite Project Solutions.sql` – SQL queries for all 21 questions
 
 ## Skills Used
